@@ -26,7 +26,7 @@
 
 <br>
 
-# ❖ I · ARGVMENTVM
+# ❖ I · ARGUMENTUM
 
 ### The method, and why it is not the usual one
 
@@ -107,7 +107,7 @@ for. This section is the one I spend longest on.
 
 <br>
 
-# ❖ II · TABVLA OPERVM
+# ❖ II · TABULA OPERUM
 
 ### Ten papers, one discipline
 
@@ -137,7 +137,7 @@ nine terms — with eight worked exercises.
 
 <br>
 
-# ❖ III · TABVLAE
+# ❖ III · TABULAE
 
 ### Eight plates from the codex
 
@@ -697,7 +697,7 @@ non-uniqueness for Euler.
 
 <br>
 
-# ❖ V · MENSVRA
+# ❖ V · MENSURA
 
 ### Every number is a measurement against an independent prediction
 
@@ -758,7 +758,7 @@ proudest of.
 
 <br>
 
-# ❖ VII · INSTRVMENTA
+# ❖ VII · INSTRUMENTA
 
 <div align="center">
 
@@ -793,7 +793,7 @@ package. Only `numpy`, `scipy`, `matplotlib` — and the papers.
 
 <br>
 
-# ❖ VIII · ITINERARIVM
+# ❖ VIII · ITINERARIUM
 
 ### The path, and where it converges
 
