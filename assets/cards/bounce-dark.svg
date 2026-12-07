@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="132" viewBox="0 0 440 132" role="img" aria-label="Cosmological bounce">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#121a2b"/></linearGradient></defs>
+  <rect x="1" y="1" width="438" height="130" rx="14" fill="url(#g)" stroke="#263247"/>
+  <g transform="translate(14,14)"><path d="M4,96 H116" stroke="#33415a"/><path d="M4,14 C30,40 44,86 60,86 C76,86 90,40 116,14" fill="none" stroke="#58a6ff" stroke-width="2.2"/>
+<circle r="4.5" fill="#f2c14e"><animateMotion dur="4s" repeatCount="indefinite" path="M4,14 C30,40 44,86 60,86 C76,86 90,40 116,14"/></circle>
+<text x="56" y="102" font-size="9" fill="#9fb0c6" font-family="Georgia,serif" font-style="italic">t</text></g>
+  <text x="150" y="52" font-family="Segoe UI,Helvetica Neue,Arial,sans-serif" font-size="16" font-weight="600" fill="#e6edf3">Cosmological bounce</text>
+  <text x="150" y="78" font-family="Segoe UI,Helvetica Neue,Arial,sans-serif" font-size="12.5" fill="#9fb0c6">Non-singular bounce with string (α′)</text>
+  <text x="150" y="96" font-family="Segoe UI,Helvetica Neue,Arial,sans-serif" font-size="12.5" fill="#9fb0c6">corrections and duality thresholds</text>
+</svg>

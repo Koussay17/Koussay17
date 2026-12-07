@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Koussay Mansouri — mathematical physics, kinetic theory, computational fluid and thermal science"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner.svg" width="100%" alt="Koussay Mansouri — mathematical physics, kinetic theory, computational fluid and thermal science">
+</picture>
 
 **Master's student, Université Polytechnique Hauts-de-France / INSA Hauts-de-France (Valenciennes, France)**
 
@@ -71,18 +75,18 @@ experiment can measure.**
 Each note comes with its own code. All are being revised (English versions, convergence studies, extended
 verification).
 
-| Topic | Repository |
-|---|---|
-| Non-singular cosmological bounce with string (α′) corrections | [cosmological bounce](https://github.com/Koussay17/Non-Singular-Cosmological-Bounce-String-Corrections-Duality-Thresholds-and-Global-Dynamics) |
-| Two-stream instability in the Vlasov–Poisson system, Penrose criterion, particle-in-cell | [Vlasov–Poisson](https://github.com/Koussay17/Vlasov-Poisson-Two-Stream-Instability-Landau-Response-Penrose-Criterion-and-PIC-Verification) |
-| Inviscid shear-flow instability: exact theorems and Kelvin–Helmholtz modes | [shear flow](https://github.com/Koussay17/Inviscid-Shear-Flow-Instability-Rayleigh-Theory-Kelvin-Helmholtz-Modes-and-Numerical-Verificatio) |
-| Symplectic integration, modified Hamiltonian and KAM tori | [symplectic integration](https://github.com/Koussay17/Symplectic-Integration-Hamiltonian-Modified-Dynamics-Chaos-KAM-and-Long-Time-Accuracy) |
-| Fourier modal method for gratings: Li's factorization rules | [Fourier modal method](https://github.com/Koussay17/Fourier-Modal-Diffraction-Li-Factorization-Rules-Convergence-and-Edge-Singularities) |
-| Hyperbolic conservation laws: weak solutions, shocks and entropy | [conservation laws](https://github.com/Koussay17/Hyperbolic-Conservation-Laws-Weak-Solutions-Shock-Waves-Entropy-and-Compressible-Flow) |
-| Turbulence: the four-fifths law and anomalous exponents | [turbulence](https://github.com/Koussay17/Turbulence-Structure-Functions-Kolmogorov-Four-Fifths-Law-Dissipative-Anomaly-and-Intermittency) |
-| Nonholonomic mechanics of rolling: holonomy and attractors | [nonholonomic mechanics](https://github.com/Koussay17/Nonholonomic-Mechanics-Geometric-Constraints-Lie-Brackets-Holonomy-and-Dynamical-Attractors) |
-| From Boltzmann to Navier–Stokes: Chapman–Enskog and lattice Boltzmann | [Boltzmann to Navier–Stokes](https://github.com/Koussay17/Boltzmann-to-Navier-Stokes-Chapman-Enskog-Gauss-Hermite-Quadrature-and-Lattice-Boltzmann) |
-| Capillary retraction of viscoelastic films: Taylor–Culick, Oldroyd-B and FENE-P | [viscoelastic retraction](https://github.com/Koussay17/Viscoelastic-Film-Retraction-Taylor-Culick-Dynamics-Oldroyd-B-Singularity-and-FENE-P-Regularization) |
+<p align="center">
+<a href="https://github.com/Koussay17/Non-Singular-Cosmological-Bounce-String-Corrections-Duality-Thresholds-and-Global-Dynamics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/bounce-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/bounce-light.svg"><img src="assets/cards/bounce-dark.svg" width="49%" alt="bounce"></picture></a>
+<a href="https://github.com/Koussay17/Vlasov-Poisson-Two-Stream-Instability-Landau-Response-Penrose-Criterion-and-PIC-Verification"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/vlasov-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/vlasov-light.svg"><img src="assets/cards/vlasov-dark.svg" width="49%" alt="vlasov"></picture></a>
+<a href="https://github.com/Koussay17/Inviscid-Shear-Flow-Instability-Rayleigh-Theory-Kelvin-Helmholtz-Modes-and-Numerical-Verificatio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/shear-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/shear-light.svg"><img src="assets/cards/shear-dark.svg" width="49%" alt="shear"></picture></a>
+<a href="https://github.com/Koussay17/Symplectic-Integration-Hamiltonian-Modified-Dynamics-Chaos-KAM-and-Long-Time-Accuracy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/symplectic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/symplectic-light.svg"><img src="assets/cards/symplectic-dark.svg" width="49%" alt="symplectic"></picture></a>
+<a href="https://github.com/Koussay17/Fourier-Modal-Diffraction-Li-Factorization-Rules-Convergence-and-Edge-Singularities"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/fourier-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/fourier-light.svg"><img src="assets/cards/fourier-dark.svg" width="49%" alt="fourier"></picture></a>
+<a href="https://github.com/Koussay17/Hyperbolic-Conservation-Laws-Weak-Solutions-Shock-Waves-Entropy-and-Compressible-Flow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/conservation-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/conservation-light.svg"><img src="assets/cards/conservation-dark.svg" width="49%" alt="conservation"></picture></a>
+<a href="https://github.com/Koussay17/Turbulence-Structure-Functions-Kolmogorov-Four-Fifths-Law-Dissipative-Anomaly-and-Intermittency"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/turbulence-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/turbulence-light.svg"><img src="assets/cards/turbulence-dark.svg" width="49%" alt="turbulence"></picture></a>
+<a href="https://github.com/Koussay17/Nonholonomic-Mechanics-Geometric-Constraints-Lie-Brackets-Holonomy-and-Dynamical-Attractors"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/nonholonomic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/nonholonomic-light.svg"><img src="assets/cards/nonholonomic-dark.svg" width="49%" alt="nonholonomic"></picture></a>
+<a href="https://github.com/Koussay17/Boltzmann-to-Navier-Stokes-Chapman-Enskog-Gauss-Hermite-Quadrature-and-Lattice-Boltzmann"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/boltzmann-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/boltzmann-light.svg"><img src="assets/cards/boltzmann-dark.svg" width="49%" alt="boltzmann"></picture></a>
+<a href="https://github.com/Koussay17/Viscoelastic-Film-Retraction-Taylor-Culick-Dynamics-Oldroyd-B-Singularity-and-FENE-P-Regularization"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/viscoelastic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/viscoelastic-light.svg"><img src="assets/cards/viscoelastic-dark.svg" width="49%" alt="viscoelastic"></picture></a>
+</p>
 
 ---
 

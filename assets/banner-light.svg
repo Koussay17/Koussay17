@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Koussay Mansouri — mathematical physics, kinetic theory, computational fluid and thermal science">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f7fc"/>
+      <stop offset="0.55" stop-color="#e8eff9"/>
+      <stop offset="1" stop-color="#efeaf9"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#58a6ff" stop-opacity="0.85"/>
+      <stop offset="0.7" stop-color="#a371f7" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#a371f7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d1b2e"/>
+      <stop offset="1" stop-color="#2e4a6e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.62" r="0.35">
+      <stop offset="0" stop-color="#ff5d6c" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ff5d6c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1f2328" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <style>
+      .eq   { font: italic 15px 'Cambria Math','Latin Modern Math','STIX Two Math',Georgia,serif; fill: #6b7c96; opacity: 0.45; }
+      .nm   { font: 600 52px 'Segoe UI','Helvetica Neue',Arial,sans-serif; letter-spacing: 1px; }
+      .sub  { font: 400 19px 'Segoe UI','Helvetica Neue',Arial,sans-serif; fill: #3b4f6b; letter-spacing: 0.4px; }
+      .tag  { font: italic 16px Georgia,'Times New Roman',serif; fill: #9a6b16; }
+      .fade { animation: fade 9s ease-in-out infinite; }
+      @keyframes fade { 0%,100% { opacity: 0.25 } 50% { opacity: 0.6 } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <rect width="1200" height="300" fill="url(#glow)"/>
+
+  <!-- equations from the work, drifting faintly -->
+  <g class="fade">
+    <text class="eq" x="640" y="52">τ<tspan baseline-shift="sub" font-size="11">mem</tspan> = −K′(0) / K(0)</text>
+    <text class="eq" x="905" y="92">δ = τ<tspan baseline-shift="sub" font-size="11">R</tspan> − τ<tspan baseline-shift="sub" font-size="11">ℓ</tspan></text>
+    <text class="eq" x="700" y="268">∂<tspan baseline-shift="sub" font-size="11">t</tspan> f + v·∇f = C[f]</text>
+    <text class="eq" x="955" y="270">1/β = A We<tspan baseline-shift="super" font-size="11">−1/2</tspan> + Re<tspan baseline-shift="super" font-size="11">−1/5</tspan></text>
+  </g>
+
+  <!-- travelling wave (phonons / heat waves) -->
+  <g transform="translate(790,0) scale(0.62,1) translate(-560,0)">
+  <path fill="none" stroke="url(#wave)" stroke-width="2.2" stroke-linecap="round"
+        d="M560,165 C600,125 640,125 680,165 S760,205 800,165 S880,125 920,165 S1000,205 1040,165 S1120,125 1160,165">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M560,165 C600,125 640,125 680,165 S760,205 800,165 S880,125 920,165 S1000,205 1040,165 S1120,125 1160,165;
+              M560,165 C600,205 640,205 680,165 S760,125 800,165 S880,205 920,165 S1000,125 1040,165 S1120,205 1160,165;
+              M560,165 C600,125 640,125 680,165 S760,205 800,165 S880,125 920,165 S1000,205 1040,165 S1120,125 1160,165"/>
+  </path>
+  <path fill="none" stroke="url(#wave)" stroke-width="1.2" stroke-opacity="0.45"
+        d="M560,165 C620,140 660,140 720,165 S840,190 900,165 S1020,140 1080,165 S1140,180 1160,170">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M560,165 C620,140 660,140 720,165 S840,190 900,165 S1020,140 1080,165 S1140,180 1160,170;
+              M560,165 C620,190 660,190 720,165 S840,140 900,165 S1020,190 1080,165 S1140,150 1160,160;
+              M560,165 C620,140 660,140 720,165 S840,190 900,165 S1020,140 1080,165 S1140,180 1160,170"/>
+  </path>
+
+  </g>
+
+  <!-- a drop impact: falling drop and spreading ripples -->
+  <g transform="translate(1040,225)">
+    <ellipse rx="0" ry="0" fill="none" stroke="#ff6b7a" stroke-width="1.6">
+      <animate attributeName="rx" values="2;70" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="ry" values="1;12" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.9;0" dur="3.2s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse rx="0" ry="0" fill="none" stroke="#ff6b7a" stroke-width="1.2">
+      <animate attributeName="rx" values="2;70" dur="3.2s" begin="1.06s" repeatCount="indefinite"/>
+      <animate attributeName="ry" values="1;12" dur="3.2s" begin="1.06s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.8;0" dur="3.2s" begin="1.06s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse rx="0" ry="0" fill="none" stroke="#ff6b7a" stroke-width="0.9">
+      <animate attributeName="rx" values="2;70" dur="3.2s" begin="2.13s" repeatCount="indefinite"/>
+      <animate attributeName="ry" values="1;12" dur="3.2s" begin="2.13s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.7;0" dur="3.2s" begin="2.13s" repeatCount="indefinite"/>
+    </ellipse>
+    <circle r="5" cx="0" fill="#ff6b7a">
+      <animate attributeName="cy" values="-120;-2;-2" keyTimes="0;0.3;1" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.95;0.95;0" keyTimes="0;0.3;0.34" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- identity -->
+  <text x="64" y="128" class="nm" fill="url(#name)">Koussay Mansouri</text>
+  <rect x="66" y="146" width="120" height="3" rx="1.5" fill="#0969da">
+    <animate attributeName="width" values="40;120;40" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <text x="66" y="186" class="sub">Mathematical physics · Kinetic theory · Computational fluid &amp; thermal science</text>
+  <text x="66" y="222" class="tag">What do the data actually determine?</text>
+</svg>
