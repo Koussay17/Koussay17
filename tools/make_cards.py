@@ -144,7 +144,6 @@ def light_banner():
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     for slug, title, line, motif in CARDS:
-        for theme in THEME:
+        for theme in ("dark",):    # one self-contained dark tile reads well on both GitHub themes
             (OUT / f"{slug}-{theme}.svg").write_text(card(slug, title, line, motif, theme), encoding="utf-8")
-    light_banner()
     print("cards:", len(list(OUT.glob("*.svg"))))

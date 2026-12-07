@@ -15,7 +15,9 @@ OUT = pathlib.Path(__file__).resolve().parents[1] / "assets"
 THEMES = {"dark": dict(ink="#e6edf3", ink2="#9198a1", grid="#262c36",
                        c=["#58a6ff", "#ff8a5c", "#3fd18b", "#f2c14e"]),
           "light": dict(ink="#1f2328", ink2="#59636e", grid="#e1e4e8",
-                        c=["#0969da", "#e16f24", "#1a7f37", "#bf8700"])}
+                        c=["#0969da", "#e16f24", "#1a7f37", "#bf8700"]),
+          "neutral": dict(ink="#768390", ink2="#768390", grid="#76839033",
+                          c=["#3b82f6", "#f0883e", "#2ea043", "#d29922"])}
 CASES = [("N_L10", "rcl", "Newtonian, high-shear viscosity", "-"),
          ("CY_L10", "rcl", "Carreau–Yasuda blood", (0, (5, 2))),
          ("SK_L10", "rcl", "Sisko blood (Laan et al. 2014 fit)", (0, (1.5, 1.5))),
