@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1b2a,55:1b3a5c,100:2e5d7d&height=190&section=header&text=Koussay%20Mansouri&fontSize=46&fontColor=f2efe9&fontAlignY=36&desc=Mathematical%20physics%20%C2%B7%20Kinetic%20theory%20%C2%B7%20Computational%20fluid%20and%20thermal%20science&descSize=16&descAlignY=58" width="100%" alt="Koussay Mansouri"/>
+<img src="assets/banner.svg" width="100%" alt="Koussay Mansouri — mathematical physics, kinetic theory, computational fluid and thermal science"/>
 
 **Master's student, Université Polytechnique Hauts-de-France / INSA Hauts-de-France (Valenciennes, France)**
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--1723--3324-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-1723-3324)
-[![HAL](https://img.shields.io/badge/HAL-preprints-B03532?style=flat-square)](https://hal.science/hal-05875833)
-[![Zenodo](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.24292676-1682D4?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24292676)
-[![Email](https://img.shields.io/badge/Email-koussay.mansouri%40uphf.fr-2e5d7d?style=flat-square&logo=maildotru&logoColor=white)](mailto:koussay.mansouri@uphf.fr)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--1723--3324-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-1723-3324)
+[![HAL](https://img.shields.io/badge/HAL-preprints-B03532?style=for-the-badge)](https://hal.science/hal-05875833)
+[![Zenodo](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.24292676-1682D4?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24292676)
+[![Email](https://img.shields.io/badge/Email-koussay.mansouri%40uphf.fr-2e5d7d?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:koussay.mansouri@uphf.fr)
 
 </div>
 
@@ -20,10 +20,6 @@ first-principles computation and simulation, and every published number comes wi
 ---
 
 ## Research
-
-<table>
-<tr>
-<td width="50%" valign="top">
 
 ### Phonon hydrodynamics in thin films
 
@@ -47,19 +43,11 @@ experiment can measure.**
 [Code and data](https://github.com/Koussay17/Phonon-Hydrodynamics-Hyperbolic-Structure-and-the-Spectral-inverse-problem-in-Thin-Films) ·
 [Zenodo archive](https://doi.org/10.5281/zenodo.24292676)
 
-</td>
-<td width="50%" valign="top">
-
-<img src="assets/phonon-memory-time.png" width="100%" alt="Memory time of AlN versus wave-vector mesh: bulk values grow, film values converge"/>
-<sub>Bulk memory time keeps growing with the mesh; the film-regularized time converges (AlN, 300 K).</sub>
-
-<img src="assets/fdtr-setup.png" width="100%" alt="Model FDTR experiment: Au transducer, AlN film, sapphire substrate"/>
-<sub>Model frequency-domain thermoreflectance experiment used to test what is measurable.</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/phonon-memory-time-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/phonon-memory-time-light.png"><img src="assets/phonon-memory-time-light.png" width="48%" alt="Memory time of AlN versus wave-vector mesh: bulk values grow, film values converge"></picture>&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/fdtr-setup-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/fdtr-setup-light.png"><img src="assets/fdtr-setup-light.png" width="48%" alt="Model FDTR experiment: Au transducer, AlN film, sapphire substrate"></picture>
+</p>
+<p align="center"><sub>Left: the bulk memory time keeps growing with the mesh while the film-regularized time converges (AlN, 300 K). Right: the model frequency-domain thermoreflectance experiment used to test what is measurable.</sub></p>
 
 ### Blood as a complex fluid in forensic free-surface flows *(in progress)*
 
@@ -71,15 +59,10 @@ experiment can measure.**
   inversion unique, with explicit error amplification factors.
 - Goal: the first identifiability and uncertainty analysis of bloodstain reconstruction.
 
-</td>
-<td width="50%" valign="top">
-
-<img src="assets/blood-drop-spreading.png" width="100%" alt="Simulated spreading of a blood drop: Newtonian and shear-thinning models coincide"/>
-<sub>Simulated spreading of a 2 mm blood drop at 4 m/s: Newtonian and shear-thinning models are indistinguishable.</sub>
-
-</td>
-</tr>
-</table>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/blood-drop-spreading-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/blood-drop-spreading-light.png"><img src="assets/blood-drop-spreading-light.png" width="72%" alt="Simulated spreading of a blood drop: Newtonian and shear-thinning models coincide"></picture>
+</p>
+<p align="center"><sub>Simulated spreading of a 2 mm blood drop at 4 m/s (Basilisk, 256 cells per diameter): Newtonian and shear-thinning blood are indistinguishable; only the zero-shear viscosity bound differs.</sub></p>
 
 ---
 
@@ -110,12 +93,12 @@ verification).
 arithmetic · **Computation** — first-principles phonon transport (Quantum ESPRESSO, phono3py), Basilisk (VOF,
 adaptive meshes), particle-in-cell, lattice Boltzmann, finite volumes, Monte Carlo and Bayesian inference
 
-![Python](https://img.shields.io/badge/Python-2e5d7d?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-2e5d7d?style=flat-square&logo=c&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-2e5d7d?style=flat-square&logo=latex&logoColor=white)
-![Lean](https://img.shields.io/badge/Lean_4-2e5d7d?style=flat-square)
-![Basilisk](https://img.shields.io/badge/Basilisk-2e5d7d?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-2e5d7d?style=flat-square&logo=linux&logoColor=white)
+![Python](https://img.shields.io/badge/Python-2e5d7d?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-2e5d7d?style=for-the-badge&logo=c&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-2e5d7d?style=for-the-badge&logo=latex&logoColor=white)
+![Lean](https://img.shields.io/badge/Lean_4-2e5d7d?style=for-the-badge)
+![Basilisk](https://img.shields.io/badge/Basilisk-2e5d7d?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-2e5d7d?style=for-the-badge&logo=linux&logoColor=white)
 
 ---
 
