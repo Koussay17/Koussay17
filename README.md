@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="Koussay Mansouri — mathematical physics, kinetic theory, computational fluid and thermal science">
 
-**Master's Engineering Student at the Polytechnic University and the National Institute of Applied Sciences of Hauts-de-France)**
+**Master's Engineering Student at the Polytechnic University and the National Institute of Applied Sciences of Hauts-de-France**
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0001--1723--3324-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-1723-3324)
 [![HAL](https://img.shields.io/badge/HAL-preprints-B03532?style=for-the-badge)](https://hal.science/hal-05875833)
