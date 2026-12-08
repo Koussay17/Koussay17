@@ -13,9 +13,9 @@
 
 ---
 
-I work on the question **"what do the data actually determine?"** — from kinetic theory to measurement. My research
-combines rigorous analysis (identifiability, bounds, proofs checked symbolically and, where possible, in Lean 4) with
-first-principles computation and simulation, and every published number comes with the code that produces it.
+From kinetic theory to measurement. My research combines rigorous analysis (identifiability, bounds,
+proofs checked symbolically and, where possible, in Lean 4) with first-principles computation and simulation,
+and every published number comes with the code that produces it.
 
 ---
 
